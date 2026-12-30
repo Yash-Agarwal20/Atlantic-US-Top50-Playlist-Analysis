@@ -1,5 +1,7 @@
 # Atlantic US Top 50 — Playlist Intelligence
 
+**Live demo:** [Open the Streamlit application](https://atlantic-us-top50-playlist-analysis-k46vm2bxfwgexbcimejmd6.streamlit.app/)
+
 An interactive data analytics project exploring US Top 50 chart performance across songs, artists, albums, and time. The application uses Python, pandas, Streamlit and Plotly to turn chart snapshots into an exploratory dashboard.
 
 ## Dataset
